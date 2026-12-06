@@ -1,358 +1,328 @@
 <!DOCTYPE html>
-<html>
-
-<!-- Head -->
+<html lang="en">
 <head>
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-
 <title>Guillermo Marshall (Economics, UBC Sauder)</title>
-      <meta name = "keywords" content = "Guillermo Marshall, Guillermo Marshall Manriquez, Marshall UBC, Marshall Economics, Marshall Econ, Guillermo Marshall Econ,UBC Sauder, guillermo marshall econ, guillermo marshall ubc, g marshall econ, industrial organization, industrial organization ubc" />
-      <meta name = "description" content = "Personal website of Guillermo Marshall, Professor of Strategy and Business Economics at UBC Sauder" />
-	
+<meta name="description" content="Personal website of Guillermo Marshall, Professor of Strategy and Business Economics at UBC Sauder">
+
 <!-- Global site tag (gtag.js) - Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-KX3V0G979K"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-
   gtag('config', 'G-KX3V0G979K');
-</script> 	
+</script>
 
-	
+<style>
+  :root {
+    --text: #222;
+    --muted: #666;
+    --rule: #e6e6e6;
+    --accent: #1d4a7a;
+  }
+
+  * { box-sizing: border-box; }
+
+  html { -webkit-text-size-adjust: 100%; }
+
+  body {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", Times, serif;
+    font-size: 17px;
+    line-height: 1.6;
+    color: var(--text);
+    background: #fff;
+  }
+
+  .page {
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 3.5rem 1.5rem 4rem;
+  }
+
+  /* Header */
+  header {
+    display: grid;
+    grid-template-columns: 190px 1fr;
+    gap: 2.25rem;
+    align-items: start;
+  }
+  header img {
+    display: block;
+    width: 190px;
+    height: auto;
+    border-radius: 4px;
+  }
+  h1 {
+    margin: 0 0 0.6rem;
+    font-size: 2.1rem;
+    font-weight: normal;
+    line-height: 1.15;
+    letter-spacing: -0.01em;
+  }
+  .affil { margin: 0 0 0.9rem; }
+  .affil .chair { font-weight: bold; }
+  .meta { margin: 0 0 1.1rem; color: var(--muted); font-size: 0.94rem; }
+
+  .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 1.4rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-size: 0.94rem;
+  }
+
+  /* Links */
+  a { color: var(--accent); text-decoration: none; }
+  a:hover, a:focus-visible { text-decoration: underline; text-underline-offset: 2px; }
+  .links a {
+    text-decoration: underline;
+    text-decoration-color: rgba(29, 74, 122, 0.35);
+    text-underline-offset: 3px;
+  }
+  .links a:hover { text-decoration-color: currentColor; }
+
+  /* Sections */
+  h2 {
+    margin: 3rem 0 1.25rem;
+    padding-bottom: 0.35rem;
+    font-size: 0.8rem;
+    font-weight: normal;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    color: var(--muted);
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .papers { list-style: none; margin: 0; padding: 0; }
+  .papers li { margin: 0 0 1.35rem; }
+  .papers .title { display: block; font-size: 1.04rem; line-height: 1.4; }
+  .papers .authors,
+  .papers .venue,
+  .papers .extra { display: block; font-size: 0.92rem; color: var(--muted); }
+  .papers .authors a { color: var(--muted); text-decoration: underline; text-decoration-color: #ccc; text-underline-offset: 2px; }
+  .papers .authors a:hover { color: var(--text); text-decoration-color: currentColor; }
+  .papers .venue i { color: var(--text); }
+  .papers .extra a { text-decoration: underline; text-decoration-color: rgba(29, 74, 122, 0.35); text-underline-offset: 2px; }
+
+  .teaching { margin: 0; padding: 0; list-style: none; }
+  .teaching li { margin: 0 0 0.35rem; }
+  .teaching .level { display: inline-block; min-width: 8.5rem; color: var(--muted); }
+
+  /* Mobile */
+  @media (max-width: 640px) {
+    body { font-size: 16px; }
+    .page { padding: 2rem 1.25rem 3rem; }
+    header { grid-template-columns: 1fr; gap: 1.25rem; }
+    header img { width: 120px; }
+    h1 { font-size: 1.75rem; }
+    .teaching .level { display: block; min-width: 0; }
+  }
+</style>
 </head>
 
-
 <body>
+<div class="page">
 
-<!-- Style -->
-<style>
+<header>
+  <picture>
+    <source type="image/webp" srcset="picture-320.webp 320w, picture-640.webp 640w" sizes="(max-width: 640px) 120px, 190px">
+    <img src="picture-320.jpg" srcset="picture-320.jpg 320w, picture-640.jpg 640w" sizes="(max-width: 640px) 120px, 190px" width="190" height="246" alt="Photo of Guillermo Marshall">
+  </picture>
 
-	body{font-family: Georgia; 
-	font-size:16px; 
-	line-height: 1.7;
-	color: #333;             /* Softens pure black text */
-}
+  <div>
+    <h1>Guillermo Marshall</h1>
+    <p class="affil">
+      <span class="chair">UPS Foundation Professor of Regulation and Competition Policy</span><br>
+      Professor of <a href="https://www.sauder.ubc.ca/thought-leadership/divisions/strategy-and-business-economics">Strategy and Business Economics</a><br>
+      Sauder School of Business, University of British Columbia
+    </p>
+    <p class="meta">
+      Ph.D., Economics, Northwestern University, 2014<br>
+      Research areas: Industrial Organization, Competition Policy; Innovation
+    </p>
+    <ul class="links">
+      <li><a href="https://g-marshall.github.io/vita_short.pdf">Curriculum vitae</a></li>
+      <li><a href="https://scholar.google.com/citations?user=QpM_5wEAAAAJ&amp;hl=en">Google Scholar</a></li>
+      <li><a href="https://www.sauder.ubc.ca/people/guillermo-marshall">Faculty Profile</a></li>
+      <li><a href="mailto:guillermo.marshall@sauder.ubc.ca">Email</a></li>
+    </ul>
+  </div>
+</header>
 
-  h1, h2 { 
-    margin-top: 1em; 
-    border-bottom: 1px solid #eee; /* Visually separates sections */
-  }
-  .publication-item {
-    margin-bottom: 1.5rem;   /* Spacing between papers */
-  }
-
-li{margin: 15px 0;}
-
-/* creates two boxes */
-#left {
-        float:left;
-        width:20%;
-        position:fixed;
-        background-color:#FFFFFF;
-}
-#center {
-        float:left;
-        width:100%;
-        max-width:initial; 
-        background-color:#FFFFFF;
-}
-#right {
-        float:right;
-        width:79%;
-        background-color:#FFFFFF;
-}
-
-a:link {
-  color: black;
-  background-color: transparent;
-  text-decoration: underline;
-}
-
-a:visited {
-  color: black;
-  background-color: transparent;
-  text-decoration: underline;
-}
-
-a:hover {
-  color: black;
-  background-color: transparent;
-  text-decoration: underline;
-}
-
-a:active {
-  color: black;
-  background-color: transparent;
-  text-decoration: underline;
-}
-
-</style>
-
-<!-- Header -->
-
-<div id="center">
-
-
-<div id="left">
-
- <br>
-<img src="https://g-marshall.github.io/picture.jpg" width="90%" height="auto"><br>
-
-</div>
-
-
-<div id="right">
-<h1>Guillermo Marshall</h1>
-<b>UPS Foundation Professor of Regulation and Competition Policy <br> 
-	Professor of <a href="https://www.sauder.ubc.ca/thought-leadership/divisions/strategy-and-business-economics"> 
-Strategy and Business Economics</a><br> 
-Sauder School of Business <br>	
-University of British Columbia <br><br></b>
-Ph.D., Economics, Northwestern University, 2014<br>
-Research areas: Industrial Organization, Competition Policy; Innovation  <br> <br>
-
-<a href="https://g-marshall.github.io/vita_short.pdf">Curriculum vitae</a>&nbsp; &nbsp;
-<a href="https://scholar.google.com/citations?user=QpM_5wEAAAAJ&hl=en">Google Scholar</a>&nbsp; &nbsp;
-	<a href="https://www.sauder.ubc.ca/people/guillermo-marshall">Faculty Profile</a>&nbsp; &nbsp;
-<a href = "mailto:guillermo.marshall@sauder.ubc.ca">Email</a>
+<main>
 
 <!-- Publications -->
-<br>
-<h2 id="Publications">Publications</h2>
-<ol>
+<h2 id="publications">Publications</h2>
+<ol class="papers">
 
-	<li><a href="https://g-marshall.github.io/si-carbonpricing.pdf">
-Self-Imposed Carbon Taxes </a><br>
-	with <a href="https://www.agparra.com/">
-Álvaro Parra</a><br>
-Accepted, <i>Canadian Journal of Economics</i>
-</li>	
-
-		<li><a href="https://g-marshall.github.io/scope.pdf">
-Identifying Scale and Scope Economies using Product Market Data </a><br>
-with <a href="https://sites.google.com/view/ekaterinakhmelnitskaya/">
-Ekaterina Khmelnitskaya</a> and <a href="https://sites.google.com/site/pscottorr/home">
-Scott Orr</a> <br>
-Accepted, <i>The RAND Journal of Economics</i>
+<li>
+  <a class="title" href="https://g-marshall.github.io/si-carbonpricing.pdf">Self-Imposed Carbon Taxes</a>
+  <span class="authors">with <a href="https://www.agparra.com/">Álvaro Parra</a></span>
+  <span class="venue">Accepted, <i>Canadian Journal of Economics</i></span>
 </li>
 
-<li><a href="https://g-marshall.github.io/teamwork.pdf">
-Teamwork in Contests </a><br>
-with <a href="https://sites.google.com/site/jorgelemuswebsite/">
-Jorge Lemus</a> <br>
-Accepted, <i>The Review of Economics and Statistics</i>	
-</li>	
-
-<li><a href="https://g-marshall.github.io/kaggle3.pdf">
-Contingent Prizes in Dynamic Contests</a><br>
-with <a href="https://sites.google.com/site/jorgelemuswebsite/">
-Jorge Lemus</a> <br>
-<i>The RAND Journal of Economics</i> 56, no. 4 (2025): 476–493
-</li>
-		
-<li><a href="https://g-marshall.github.io/monopsony.pdf">
-Monopsony Power and Upstream Innovation</a><br>
-with <a href="https://www.agparra.com/">
-Álvaro Parra</a><br>
-<i>Journal of Industrial Economics</i> 72, no. 2 (2024): 1005-1020	
+<li>
+  <a class="title" href="https://g-marshall.github.io/scope.pdf">Identifying Scale and Scope Economies using Product Market Data</a>
+  <span class="authors">with <a href="https://sites.google.com/view/ekaterinakhmelnitskaya/">Ekaterina Khmelnitskaya</a> and <a href="https://sites.google.com/site/pscottorr/home">Scott Orr</a></span>
+  <span class="venue">Accepted, <i>The RAND Journal of Economics</i></span>
 </li>
 
-<li><a href="https://g-marshall.github.io/shillbidding.pdf">
-Identification in English Auctions with Shill Bidding</a><br>
-<i>Quantitative Marketing and Economics</i> 22, no. 2 (2024): 193–222		
-</li>	
-
-<li><a href="https://g-marshall.github.io/flights.pdf">
-Mergers and Organizational Disruption: Evidence from the US Airline Industry </a><br>
-with <a href="https://sites.google.com/view/juliagonzalez">
-Julia Gonzalez</a> and <a href="https://sites.google.com/site/jorgelemuswebsite/">
-Jorge Lemus</a> <br>
-<i>Journal of Economics & Management Strategy</i> 33 (2024): 111-130	
-	</li>	
-
-<li><a href="https://g-marshall.github.io/direction.pdf">
-R&D Competition and the Direction of Innovation</a><br>
-with <a href="https://www.kevinbryanecon.com/">
-Kevin Bryan</a> and <a href="https://sites.google.com/site/jorgelemuswebsite/">
-Jorge Lemus</a> <br>
-<i>International Journal of Industrial Organization</i> 82 (2022): 102841
+<li>
+  <a class="title" href="https://g-marshall.github.io/teamwork.pdf">Teamwork in Contests</a>
+  <span class="authors">with <a href="https://sites.google.com/site/jorgelemuswebsite/">Jorge Lemus</a></span>
+  <span class="venue">Accepted, <i>The Review of Economics and Statistics</i></span>
 </li>
 
-<li><a href="https://g-marshall.github.io/vmg.pdf">
-Diagnosing Anticompetitive Effects of Vertical Integration by Multiproduct Firms </a><br>
-with <a href="http://flucoe.github.io">
-Fernando Luco</a> <br>
-		<i>Review of Industrial Organization</i> 59, no. 2 (2021): 381-392<br>
-&emsp;-<a href="https://g-marshall.github.io/RIO_2021_MATLAB_code.zip">
-MATLAB code </a>
-</li>	
-
-<li><a href="https://g-marshall.github.io/hpdi.pdf">
-Announcing High Prices to Deter Innovation</a><br>
-with <a href="https://www.agparra.com/">
-Álvaro Parra</a><br>
-<i>Management Science</i> 67, no. 4 (2021): 2448-65
+<li>
+  <a class="title" href="https://g-marshall.github.io/kaggle3.pdf">Contingent Prizes in Dynamic Contests</a>
+  <span class="authors">with <a href="https://sites.google.com/site/jorgelemuswebsite/">Jorge Lemus</a></span>
+  <span class="venue"><i>The RAND Journal of Economics</i> 56, no. 4 (2025): 476–493</span>
 </li>
 
-<li><a href="https://g-marshall.github.io/kaggle1.pdf">
-Dynamic Tournament Design: Evidence from Prediction Contests</a><br>
-with <a href="https://sites.google.com/site/jorgelemuswebsite/">
-Jorge Lemus</a><br>
-<i>Journal of Political Economy</i> 129, no. 2 (2021): 383-420
+<li>
+  <a class="title" href="https://g-marshall.github.io/monopsony.pdf">Monopsony Power and Upstream Innovation</a>
+  <span class="authors">with <a href="https://www.agparra.com/">Álvaro Parra</a></span>
+  <span class="venue"><i>Journal of Industrial Economics</i> 72, no. 2 (2024): 1005–1020</span>
 </li>
 
-<li><a href="https://g-marshall.github.io/soda_vi.pdf">
-The Competitive Impact of Vertical Integration by Multiproduct Firms</a><br>
-with <a href="http://flucoe.github.io">
-Fernando Luco</a><br>
-<i>American Economic Review</i> 110, no. 7 (2020): 2041-64<br>
-&emsp;-Summary on <a href="https://microeconomicinsights.org/effects-of-vertical-mergers-on-competition-evidence-from-the-carbonated-drinks-industry/">
-Microeconomic Insights</a>
+<li>
+  <a class="title" href="https://g-marshall.github.io/shillbidding.pdf">Identification in English Auctions with Shill Bidding</a>
+  <span class="venue"><i>Quantitative Marketing and Economics</i> 22, no. 2 (2024): 193–222</span>
 </li>
 
-<li><a href="https://g-marshall.github.io/search_whpd.pdf">
-Search and Wholesale Price Discrimination</a><br>
-<i>The RAND Journal of Economics</i> 51, no. 2 (2020): 346-374
+<li>
+  <a class="title" href="https://g-marshall.github.io/flights.pdf">Mergers and Organizational Disruption: Evidence from the US Airline Industry</a>
+  <span class="authors">with <a href="https://sites.google.com/view/juliagonzalez">Julia Gonzalez</a> and <a href="https://sites.google.com/site/jorgelemuswebsite/">Jorge Lemus</a></span>
+  <span class="venue"><i>Journal of Economics &amp; Management Strategy</i> 33 (2024): 111–130</span>
 </li>
 
-<li><a href="https://g-marshall.github.io/innovation_comp.pdf">
-Innovation and Competition: The Role of the Product Market</a><br>
-with <a href="https://www.agparra.com/">
-Álvaro Parra</a><br>
-<i>International Journal of Industrial Organization</i> 65 (2019): 221-247 <br>
-&emsp;-Winner of the IJIO Best Theoretical Paper Award 2019
+<li>
+  <a class="title" href="https://g-marshall.github.io/direction.pdf">R&amp;D Competition and the Direction of Innovation</a>
+  <span class="authors">with <a href="https://www.kevinbryanecon.com/">Kevin Bryan</a> and <a href="https://sites.google.com/site/jorgelemuswebsite/">Jorge Lemus</a></span>
+  <span class="venue"><i>International Journal of Industrial Organization</i> 82 (2022): 102841</span>
 </li>
 
-<li><a href="https://g-marshall.github.io/travelcosts.pdf">
-Measuring the Impact of Travel Costs on Grocery Shopping</a><br>
-with Tiago Pires<br>
-<i>The Economic Journal</i> 128, no. 614 (2018): 2538-2557
+<li>
+  <a class="title" href="https://g-marshall.github.io/vmg.pdf">Diagnosing Anticompetitive Effects of Vertical Integration by Multiproduct Firms</a>
+  <span class="authors">with <a href="http://flucoe.github.io">Fernando Luco</a></span>
+  <span class="venue"><i>Review of Industrial Organization</i> 59, no. 2 (2021): 381–392</span>
+  <span class="extra"><a href="https://g-marshall.github.io/RIO_2021_MATLAB_code.zip">MATLAB code</a></span>
 </li>
 
-<li><a href="https://g-marshall.github.io/pdmp.pdf">
-A Path Out: Prescription Drug Abuse, Treatment, and Suicide</a><br>
-with <a href="https://sites.google.com/site/markborgschulte/">
-Mark Borgschulte</a> and <a href="https://adriana-corredorwaldron.github.io">
-Adriana Corredor-Waldron</a><br>
-<i>Journal of Economic Behavior & Organization</i> 149 (2018): 169-184
+<li>
+  <a class="title" href="https://g-marshall.github.io/hpdi.pdf">Announcing High Prices to Deter Innovation</a>
+  <span class="authors">with <a href="https://www.agparra.com/">Álvaro Parra</a></span>
+  <span class="venue"><i>Management Science</i> 67, no. 4 (2021): 2448–65</span>
 </li>
 
-<li><a href="https://g-marshall.github.io/trips.pdf">
-When the Clock Starts Ticking: Measuring Strategic Responses to TRIPS's Patent Term Change</a><br>
-with <a href="https://sites.google.com/site/jorgelemuswebsite/">
-Jorge Lemus</a><br>
-<i>Research Policy</i> 47, no. 4 (2018): 796-804 
+<li>
+  <a class="title" href="https://g-marshall.github.io/kaggle1.pdf">Dynamic Tournament Design: Evidence from Prediction Contests</a>
+  <span class="authors">with <a href="https://sites.google.com/site/jorgelemuswebsite/">Jorge Lemus</a></span>
+  <span class="venue"><i>Journal of Political Economy</i> 129, no. 2 (2021): 383–420</span>
 </li>
 
-<li><a href="https://g-marshall.github.io/maryland.pdf">
-Start-up Nation? Slave Wealth and Entrepreneurship in Civil War Maryland </a><br>
-with <a href="http://fagonza4.github.io">
-Felipe González</a> and <a href="http://tuvalu.santafe.edu/~snaidu/">
-Suresh Naidu</a><br>
-<i>Journal of Economic History</i> 77, no. 2 (2017): 373-405
+<li>
+  <a class="title" href="https://g-marshall.github.io/soda_vi.pdf">The Competitive Impact of Vertical Integration by Multiproduct Firms</a>
+  <span class="authors">with <a href="http://flucoe.github.io">Fernando Luco</a></span>
+  <span class="venue"><i>American Economic Review</i> 110, no. 7 (2020): 2041–64</span>
+  <span class="extra">Summary on <a href="https://microeconomicinsights.org/effects-of-vertical-mergers-on-competition-evidence-from-the-carbonated-drinks-industry/">Microeconomic Insights</a></span>
 </li>
 
-<li><a href="https://g-marshall.github.io/hasslecosts.pdf">
-Hassle Costs and Price Discrimination: An Empirical Welfare Analysis </a><br>
-<i>American Economic Journal: Applied Economics</i> 7, no. 3 (2015): 123-46
+<li>
+  <a class="title" href="https://g-marshall.github.io/search_whpd.pdf">Search and Wholesale Price Discrimination</a>
+  <span class="venue"><i>The RAND Journal of Economics</i> 51, no. 2 (2020): 346–374</span>
+</li>
+
+<li>
+  <a class="title" href="https://g-marshall.github.io/innovation_comp.pdf">Innovation and Competition: The Role of the Product Market</a>
+  <span class="authors">with <a href="https://www.agparra.com/">Álvaro Parra</a></span>
+  <span class="venue"><i>International Journal of Industrial Organization</i> 65 (2019): 221–247</span>
+  <span class="extra">Winner of the IJIO Best Theoretical Paper Award 2019</span>
+</li>
+
+<li>
+  <a class="title" href="https://g-marshall.github.io/travelcosts.pdf">Measuring the Impact of Travel Costs on Grocery Shopping</a>
+  <span class="authors">with Tiago Pires</span>
+  <span class="venue"><i>The Economic Journal</i> 128, no. 614 (2018): 2538–2557</span>
+</li>
+
+<li>
+  <a class="title" href="https://g-marshall.github.io/pdmp.pdf">A Path Out: Prescription Drug Abuse, Treatment, and Suicide</a>
+  <span class="authors">with <a href="https://sites.google.com/site/markborgschulte/">Mark Borgschulte</a> and <a href="https://adriana-corredorwaldron.github.io">Adriana Corredor-Waldron</a></span>
+  <span class="venue"><i>Journal of Economic Behavior &amp; Organization</i> 149 (2018): 169–184</span>
+</li>
+
+<li>
+  <a class="title" href="https://g-marshall.github.io/trips.pdf">When the Clock Starts Ticking: Measuring Strategic Responses to TRIPS's Patent Term Change</a>
+  <span class="authors">with <a href="https://sites.google.com/site/jorgelemuswebsite/">Jorge Lemus</a></span>
+  <span class="venue"><i>Research Policy</i> 47, no. 4 (2018): 796–804</span>
+</li>
+
+<li>
+  <a class="title" href="https://g-marshall.github.io/maryland.pdf">Start-up Nation? Slave Wealth and Entrepreneurship in Civil War Maryland</a>
+  <span class="authors">with <a href="http://fagonza4.github.io">Felipe González</a> and <a href="http://tuvalu.santafe.edu/~snaidu/">Suresh Naidu</a></span>
+  <span class="venue"><i>Journal of Economic History</i> 77, no. 2 (2017): 373–405</span>
+</li>
+
+<li>
+  <a class="title" href="https://g-marshall.github.io/hasslecosts.pdf">Hassle Costs and Price Discrimination: An Empirical Welfare Analysis</a>
+  <span class="venue"><i>American Economic Journal: Applied Economics</i> 7, no. 3 (2015): 123–46</span>
 </li>
 
 </ol>
 
 <!-- Working papers -->
-<br>
-<h2 id="Working Papers">Working Papers</h2>
-<ol>
+<h2 id="working-papers">Working Papers</h2>
+<ol class="papers">
 
-
-	
-	<li><a href="https://g-marshall.github.io/vietnam_contests.pdf">
-A Comparison of Contests and Contracts to Deliver Cost-effective Energy Conservation</a><br>
-with <a href="https://www.teevratgarg.com/">
-Teevrat Garg</a>,
-<a href="https://sites.google.com/site/jorgelemuswebsite/">
-Jorge Lemus</a>, and
-	<a href="https://sites.google.com/view/chita/home"> 
-Chi Ta</a><br>
-November 2026 <br>
-&emsp; -	<a href="https://g-marshall.github.io/pap_vietnam.pdf">
- Pre-analysis plan</a> <br>
-	&emsp; - Summary on <a href="https://www.povertyactionlab.org/initiative-project/using-contests-deliver-cost-effective-energy-conservation-vietnam">
-J-PAL website</a>
-</li>
-	
-
-<li><a href="https://g-marshall.github.io/rsa_yogurt.pdf">
-The Equilibrium Effects of Revenue-Sharing Agreements</a><br>
-with <a href="http://flucoe.github.io">
-Fernando Luco</a><br>
-November 2026 <br>
-	&emsp; - Conditionally accepted at <i>The Economic Journal</i>
+<li>
+  <a class="title" href="https://g-marshall.github.io/vietnam_contests.pdf">A Comparison of Contests and Contracts to Deliver Cost-effective Energy Conservation</a>
+  <span class="authors">with <a href="https://www.teevratgarg.com/">Teevrat Garg</a>, <a href="https://sites.google.com/site/jorgelemuswebsite/">Jorge Lemus</a>, and <a href="https://sites.google.com/view/chita/home">Chi Ta</a></span>
+  <span class="venue">November 2026</span>
+  <span class="extra"><a href="https://g-marshall.github.io/pap_vietnam.pdf">Pre-analysis plan</a> · Summary on <a href="https://www.povertyactionlab.org/initiative-project/using-contests-deliver-cost-effective-energy-conservation-vietnam">J-PAL website</a></span>
 </li>
 
-
-	<li><a href="https://g-marshall.github.io/exit_bounds.pdf">
-Inference with an Incomplete Model of Firm Exit</a><br>
-August 2026 <br>
+<li>
+  <a class="title" href="https://g-marshall.github.io/rsa_yogurt.pdf">The Equilibrium Effects of Revenue-Sharing Agreements</a>
+  <span class="authors">with <a href="http://flucoe.github.io">Fernando Luco</a></span>
+  <span class="venue">November 2026</span>
+  <span class="extra">Conditionally accepted at <i>The Economic Journal</i></span>
 </li>
 
-
-
+<li>
+  <a class="title" href="https://g-marshall.github.io/exit_bounds.pdf">Inference with an Incomplete Model of Firm Exit</a>
+  <span class="venue">August 2026</span>
+</li>
 
 </ol>
-	
+
 <!-- Work in progress -->
-<br>
-<h2 id="Work in Progress">Work in Progress</h2>
-<ol>
+<h2 id="work-in-progress">Work in Progress</h2>
+<ol class="papers">
 
-	<li><a href="https://g-marshall.github.io/registeredreport_vietnam2025.pdf">
-Energy Conservation under Repeated Contracts and
-Contests (Pre-registered report)</a><br>
-with <a href="https://www.teevratgarg.com/">
-Teevrat Garg</a>,
-<a href="https://sites.google.com/site/jorgelemuswebsite/">
-Jorge Lemus</a>, and
-	<a href="https://sites.google.com/view/chita/home"> 
-Chi Ta</a><br>
-May 2025 <br>
-	&emsp; -	Registered report accepted based on pre-results review, <i>Journal of Development Economics</i>
+<li>
+  <a class="title" href="https://g-marshall.github.io/registeredreport_vietnam2025.pdf">Energy Conservation under Repeated Contracts and Contests (Pre-registered report)</a>
+  <span class="authors">with <a href="https://www.teevratgarg.com/">Teevrat Garg</a>, <a href="https://sites.google.com/site/jorgelemuswebsite/">Jorge Lemus</a>, and <a href="https://sites.google.com/view/chita/home">Chi Ta</a></span>
+  <span class="venue">May 2025</span>
+  <span class="extra">Registered report accepted based on pre-results review, <i>Journal of Development Economics</i></span>
 </li>
-	
-
 
 </ol>
 
+<!-- Teaching -->
+<h2 id="teaching">Teaching</h2>
+<ul class="teaching">
+  <li><span class="level">PhD</span> Industrial organization</li>
+  <li><span class="level">MBA</span> Business strategy; Climate economics and strategy</li>
+  <li><span class="level">Undergraduate</span> Business strategy</li>
+</ul>
 
-
-
-<br>
-<h2>Teaching</h2>
-<ul>
-
-
-<li>
-PhD: Industrial organization
-</li>
-	
-<li>
-MBA: Business strategy; Climate economics and strategy
-</li>
-
-<li>
-Undergraduate: Business strategy
-</li>	
-	
-
-
-</ul>	
-
-
-
-
+</main>
 </div>
-
 </body>
 </html>
